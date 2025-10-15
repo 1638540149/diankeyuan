@@ -1,0 +1,21 @@
+spring:
+    application:
+        name: dataplayback
+    servlet:
+        multipart:
+            max-file-size: 10000MB
+            max-request-size: 10000MB
+            enabled: true
+#            location: /tmp/uploads/tmp
+            location: E:/tmp/uploads/tmp
+    datasource:
+        driver-class-name: com.mysql.cj.jdbc.Driver
+        username: root
+        password: zw.5212623
+        url: jdbc:mysql://localhost:3306/dataplayback?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true&useSSL=false
+server:
+    port: 19000
+#filePath: /tmp/uploads
+filePath: E:/tmp/uploads
+mybatis-plus:
+    type-aliases-package: com.wy.dataplayback.entity
